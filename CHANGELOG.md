@@ -4,6 +4,9 @@ All notable changes to `cheap-rag` will be recorded in this file.
 
 ## [Unreleased]
 
+### Fixed
+- Restored macOS CI and release builds by replacing the retired macOS 14 runner with macOS 15.
+
 ## [0.2.2] - 2026-04-22
 
 ### Added

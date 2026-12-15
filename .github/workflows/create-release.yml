@@ -64,7 +64,7 @@ jobs:
     needs: create-release
     uses: ./.github/workflows/release-reusable.yml
     with:
-      runner: macos-14
+      runner: macos-15
       goos: darwin
       goarch: arm64
       binary_name: cheaprag
