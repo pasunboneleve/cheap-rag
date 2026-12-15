@@ -14,4 +14,4 @@ jobs:
   go:
     uses: ./.github/workflows/go-ci-reusable.yml
     with:
-      runner: macos-14
+      runner: macos-15
